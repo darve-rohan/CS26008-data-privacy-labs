@@ -1,5 +1,7 @@
 # CS26008 - Data Privacy Labs
 
+**Student:** Rohan Darve | **Roll No:** 26CSM2S08 | **Course:** CS26008 (Data Privacy)
+
 Lab assignments for the Data Privacy course (CS26008), maintained as a running record of each lab's question, solution script, screenshots of results, and final document.
 
 **Tools used:** PostgreSQL 17, psql / pgAdmin 4, VS Code.
