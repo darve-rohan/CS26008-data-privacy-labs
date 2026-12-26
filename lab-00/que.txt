@@ -1,0 +1,6 @@
+A hospital maintains a database containing patients' personal information, medical diagnoses, treatment details and billing information. Different stakeholders, such as doctors, researchers, and database administrators, require different levels of access to this information.
+Design and populate a healthcare database with and implement appropriate SQL queries, views and stored procedures to:
+1. Manage healthcare information by creating a necessary database 
+2. Identify and classify privacy-sensitive attributes by writing SQL Queries
+3. Control access to confidential medical data and Define the application for defining the control access
+for the given dataset.

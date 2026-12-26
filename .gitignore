@@ -1,0 +1,11 @@
+# Database dumps, logs and credentials (never commit)
+*.dump
+*.log
+pgpass.conf
+.env
+
+# Editor / OS junk
+.vscode/
+Thumbs.db
+~$*
+.DS_Store
