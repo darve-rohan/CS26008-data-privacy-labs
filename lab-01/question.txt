@@ -1,0 +1,2 @@
+1. Implement K-Anonymization for the Dataset given in below link. ( Assume K =2,3,4 etc )
+ 2. Implement the K-Anonmization technique using Full Domain Generalization mechanism.
