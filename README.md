@@ -4,7 +4,7 @@
 
 Lab assignments for the Data Privacy course (CS26008), maintained as a running record of each lab's question, solution script, screenshots of results, and final document.
 
-**Tools used:** PostgreSQL 17, psql / pgAdmin 4, Python 3, VS Code.
+**Tools used:** PostgreSQL 17, psql / pgAdmin 4, Python 3 (pandas), VS Code.
 
 ## Lab index
 
@@ -30,9 +30,12 @@ Lab assignments for the Data Privacy course (CS26008), maintained as a running r
 
 ## Lab 01 - how to reproduce
 
-1. Requires Python 3 (standard library only — no external packages).
-2. Run the solution from the repository root:
-   `python lab-01/lab01_k_anonymity.py`
-   - Part 1 applies local group generalization for `k = 2, 3, 4` (QI = `age, gender, pin_code`; sensitive attribute = `diagnosis`).
-   - Part 2 applies Full Domain Generalization (age → decades, pin_code → 3-digit prefix + `***`, gender unchanged).
-3. Anonymized CSVs and result screenshots (`01` to `05`) are written to `lab-01/result/`; the written document is `lab-01/Lab01_K_Anonymization.docx`.
+1. Install pandas: `pip install pandas`
+2. Run from the `lab-01` folder:
+   ```
+   cd lab-01
+   python lab01_k_anonymity.py
+   ```
+   - Question 1: brute-force K-Anonymization for `k = 2, 3, 4` — tries generalization levels `0, 1, 2` in order and stops (`break`) at the first level where `groupby(["age", "gender", "pin_code"]).size()` has minimum size `>= k`. (QI = `age, gender, pin_code`; sensitive attribute = `diagnosis`).
+   - Question 2: Full Domain Generalization — applies one fixed domain mapping to all rows (`age` → decades `20-29`…, `pin_code` → 3-digit prefix + `***`, `gender` unchanged), giving 20 classes of size 5 that satisfy `k = 2, 3, 4` at once.
+3. Anonymized CSVs and result screenshots (`01` to `05`) are in `lab-01/result/`; the written document is `lab-01/Lab01_K_Anonymization.docx`.
